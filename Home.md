@@ -10,8 +10,8 @@
 ### Reuniones
 |Descripción |Acuerdo |
 |:----|:----|
-|Frecuencia de las reuniones |Tres |
-|Días |Lunes, Martes y Jueves |
+|Frecuencia de las reuniones |Dos|
+|Días |Martes y Jueves |
 |Hora |7 pm |
 |Lugar |Slack (meet) |
 |Asegurara cumplimiento tareas |Tablero github |
