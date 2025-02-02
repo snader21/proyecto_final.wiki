@@ -10,3 +10,4 @@
 
 * [Vision de arquitectura](https://github.com/user-attachments/files/18632784/Vision.de.arquitectura.pdf)
 
+* [Estrategia de Pruebas](https://github.com/user-attachments/files/18632790/Estrategia.de.Pruebas.pdf)
