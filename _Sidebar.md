@@ -6,5 +6,6 @@
 
 * **[Objetivos, restricciones y requisitos de calidad](https://github.com/user-attachments/files/18629314/Objetivos.restricciones.y.requisitos.de.calidad.1.pptx)**
 
-
 * **[EDT - CCP](https://github.com/user-attachments/files/18629321/EDT.-.CCP.pdf)**
+
+* **[Vision de arquitectura](https://github.com/user-attachments/files/18632568/Vision.de.arquitectura.pptx)**
