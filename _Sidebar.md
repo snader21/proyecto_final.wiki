@@ -8,4 +8,4 @@
 
 * **[EDT - CCP](https://github.com/user-attachments/files/18629321/EDT.-.CCP.pdf)**
 
-* **[Vision de arquitectura](https://github.com/user-attachments/files/18632568/Vision.de.arquitectura.pptx)**
+* **[Vision de arquitectura.pptx](https://github.com/user-attachments/files/18632677/Vision.de.arquitectura.1.pptx)**
