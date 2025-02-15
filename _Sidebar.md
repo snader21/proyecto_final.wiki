@@ -10,4 +10,10 @@
 * [Vision de arquitectura](https://github.com/user-attachments/files/18632784/Vision.de.arquitectura.pdf)
 * [Estrategia de Pruebas](https://github.com/user-attachments/files/18632790/Estrategia.de.Pruebas.pdf)
 
-### Semana 3
+### Semana 4
+* [Arquitectura](https://github.com/user-attachments/files/18808257/Arquitectura.pdf)
+* [Patrones de diseño detallados](https://github.com/user-attachments/files/18808258/Patrones.de.diseno.detallados.pdf)
+* [Diseño del experimento](https://github.com/user-attachments/files/18808263/Diseno.del.experimento.pdf)
+* [Estrategia de Pruebas](https://github.com/user-attachments/files/18632790/Estrategia.de.Pruebas.pdf)
+
+
