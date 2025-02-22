@@ -17,9 +17,9 @@
 * [Estrategia de Pruebas](https://github.com/user-attachments/files/18632790/Estrategia.de.Pruebas.pdf)
 
 ### Semana 5
-[Arquitectura](https://github.com/user-attachments/files/18923220/Arquitectura.1.pdf)
-[Patrones de diseño detallados](https://github.com/user-attachments/files/18923222/Patrones.de.diseno.detallados.1.pdf)
-[Diseño del experimento](https://github.com/user-attachments/files/18923224/Diseno.del.experimento.1.pdf)
-[Estrategia de Pruebas](https://github.com/user-attachments/files/18923226/Estrategia.de.Pruebas.1.pdf)
+* [Arquitectura](https://github.com/user-attachments/files/18923220/Arquitectura.1.pdf)
+* [Patrones de diseño detallados](https://github.com/user-attachments/files/18923222/Patrones.de.diseno.detallados.1.pdf)
+* [Diseño del experimento](https://github.com/user-attachments/files/18923224/Diseno.del.experimento.1.pdf)
+* [Estrategia de Pruebas](https://github.com/user-attachments/files/18923226/Estrategia.de.Pruebas.1.pdf)
 
 
