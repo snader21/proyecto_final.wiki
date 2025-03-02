@@ -22,4 +22,9 @@
 * [Diseño del experimento](https://github.com/user-attachments/files/18923224/Diseno.del.experimento.1.pdf)
 * [Estrategia de Pruebas](https://github.com/user-attachments/files/18923226/Estrategia.de.Pruebas.1.pdf)
 
+### Semana 6
+* [Informe avance de ejecución de experimento.pdf](https://github.com/user-attachments/files/19043138/Informe.avance.de.ejecucion.de.experimento.pdf)
+* [Arquitectura (semana 5).pdf](https://github.com/user-attachments/files/19043153/Arquitectura.semana.5.pdf)
+
+
 
