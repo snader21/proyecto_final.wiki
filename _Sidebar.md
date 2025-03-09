@@ -26,5 +26,7 @@
 * [Informe avance de ejecución de experimento.pdf](https://github.com/user-attachments/files/19043138/Informe.avance.de.ejecucion.de.experimento.pdf)
 * [Arquitectura (semana 5).pdf](https://github.com/user-attachments/files/19043153/Arquitectura.semana.5.pdf)
 
+### Semana 7
+* [Conclusiones experimento](https://github.com/user-attachments/files/19152318/Conclusiones.experimento.pdf)
 
 
