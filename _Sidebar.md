@@ -28,6 +28,6 @@
 
 ### Semana 7
 * [Conclusiones experimento](https://github.com/user-attachments/files/19152318/Conclusiones.experimento.pdf)
-* [Arquitectura.pdf](https://github.com/user-attachments/files/19152333/Arquitectura.2.pdf)
+* [Arquitectura](https://github.com/user-attachments/files/19152333/Arquitectura.2.pdf)
 
 
