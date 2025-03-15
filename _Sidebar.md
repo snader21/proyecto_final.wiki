@@ -4,7 +4,7 @@
 * [Acta de constitución](https://github.com/user-attachments/files/18546434/Acta-de-Constitucion-.pdf)
 * [Requerimientos JIRA](https://uniandes-proyecto-integrador-g8.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible&issueParent=10011%2C10002%2C10001&selectedIssue=SCRUM-13&atlOrigin=eyJpIjoiYjY0ZTEwYmQ1NTU0NDZmN2EyMmEwMTU0NGYyNjIzZTAiLCJwIjoiaiJ9)
 
-### Semana 2
+### Semana 2 y 3
 * [Objetivos, restricciones y requisitos de calidad](https://github.com/user-attachments/files/18632783/Objetivos.restricciones.y.requisitos.de.calidad.pdf)
 * [EDT - CCP](https://github.com/user-attachments/files/18629321/EDT.-.CCP.pdf)
 * [Vision de arquitectura](https://github.com/user-attachments/files/18632784/Vision.de.arquitectura.pdf)
