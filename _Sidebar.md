@@ -30,4 +30,10 @@
 * [Conclusiones experimento](https://github.com/user-attachments/files/19152318/Conclusiones.experimento.pdf)
 * [Arquitectura](https://github.com/user-attachments/files/19152333/Arquitectura.2.pdf)
 
+### Semana 8
+* [Guía de usuario](https://github.com/user-attachments/files/19263311/Guia.de.usuario.pdf)
+* [Documentación técnica](https://github.com/user-attachments/files/19263309/Documentacion.tecnica.pdf)
+* [Lecciones aprendidas](https://github.com/user-attachments/files/19263333/Lecciones.aprendidas.pdf)
+
+
 
