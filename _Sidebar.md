@@ -1,7 +1,7 @@
 **[Home]()**
 ### Proyecto 2
 * [Flujo de trabajo](Flujo_de_trabajo)
-* [Evidencias de pruebas]()
+* [Ejecución de pruebas](https://github.com/user-attachments/files/19621252/Ejecucion.de.pruebas.pdf)
 
 ### Semana 1
 * [Enunciado del Proyecto](https://github.com/user-attachments/files/18546399/MISW4501-202511-Proyecto.pdf)
