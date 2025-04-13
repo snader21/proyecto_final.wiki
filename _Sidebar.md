@@ -2,6 +2,8 @@
 ### Proyecto 2
 * [Flujo de trabajo](Flujo_de_trabajo)
 * [Ejecución de pruebas](https://github.com/user-attachments/files/19621252/Ejecucion.de.pruebas.pdf)
+* [Ejecución de pruebas s3]
+* [Ejecucion de pruebas-s3.pdf](https://github.com/user-attachments/files/19725181/Ejecucion.de.pruebas-s3.pdf)
 
 ### Sprint 1
 * [Retrospectiva](Retrospectiva_SP1)
