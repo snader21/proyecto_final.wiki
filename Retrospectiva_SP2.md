@@ -13,7 +13,6 @@ _Lo que funcionó y queremos mantener._
 - Consolidamos mejor los límites entre los microservicios.
 - La demo interna ayudó a detectar problemas a tiempo.
 - El pipeline de CI/CD fue estable y permitió entregas más rápidas.
-- Mejoramos la documentación de contratos y cambios.
 
 ---
 
@@ -31,8 +30,7 @@ _Aspectos a ajustar para el próximo sprint._
 _Acciones específicas para seguir mejorando._
 
 1. Planificar tiempos de refactorización desde el principio del sprint.
-2. Integrar validaciones automáticas en los pipelines.
-3. Hacer cierres diarios más breves pero consistentes para ajustar desvíos rápido.
+2. Hacer cierres diarios más breves pero consistentes para ajustar desvíos rápido.
 
 ---
 
