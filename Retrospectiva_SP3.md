@@ -38,8 +38,8 @@ _Acciones para mejorar en próximos ciclos._
 _Del 1 al 5, ¿cómo lo calificamos?_
 
 - **Andrés:** 5 – se cumplió lo planeado y se notó la mejora en la coordinación.
-- **Ricardo:** 4 – bien cerrado, aunque podríamos prever mejor las integraciones externas.
-- **Fabián:** 5 – ritmo más equilibrado, sin sobresaltos al final.
-- **Said:** 5 – muy fluido, fue el sprint más sólido del proyecto.
+- **Ricardo:** 4 – bien cerrado, aunque podríamos anticiparnos mejor a las integraciones externas.
+- **Fabián:** 5 – hubo un ritmo más equilibrado, sin tantos sobresaltos al final.
+- **Said:** 5 – muy fluido, fue el sprint más sólido que tuvimos en el proyecto.
 
 ---
