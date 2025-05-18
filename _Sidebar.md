@@ -8,6 +8,7 @@
 ### Sprint 1
 * [Retrospectiva SP1](Retrospectiva_SP1)
 * [Retrospectiva SP2](Retrospectiva_SP2)
+* [Retrospectiva SP3](Retrospectiva_SP3)
 
 ### Sprint 2
 
