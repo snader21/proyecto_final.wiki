@@ -4,6 +4,9 @@
 * [Ejecución de pruebas](https://github.com/user-attachments/files/19621252/Ejecucion.de.pruebas.pdf)
 * [Ejecucion de pruebas-s3.pdf](https://github.com/user-attachments/files/19725181/Ejecucion.de.pruebas-s3.pdf)
 * [Ejecucion de pruebas-s4.pdf](https://github.com/user-attachments/files/19931796/Ejecucion.de.pruebas.1.pdf)
+* [Ejecucion de pruebas-s7.pdf](https://github.com/user-attachments/files/20273948/Ejecucion.de.pruebas-s7.pdf)
+
+
 
 ### Sprint 1
 * [Retrospectiva SP1](Retrospectiva_SP1)
